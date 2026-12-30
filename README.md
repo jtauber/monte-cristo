@@ -30,7 +30,7 @@ Every word of the English is there once, in its own order, except for the footno
 
 **How it was made.** `scripts/align.py` compares the English translation with the machine translation of the French, so it matches English with English. It was written with Claude in December 2026.
 
-**How good it is.** The settings were chosen to fit chapters 1 and 2, where it puts over 99% of the text in the same place as the alignment by hand. In the other chapters, Claude read about 150 matches marked `auto`, chosen at random, and found none wrong. Of 45 places where an English paragraph was divided, one was cut too late. Nobody has read the whole of it. Most of the rows marked `check` that were read were right too.
+**How good it is.** The settings were chosen to fit chapters 1 and 2, where it puts over 99% of the text in the same place as the alignment by hand. In the other chapters, Claude read 150 matches marked `auto`, chosen at random. One had a sentence missing from its start, which was put right by a change to the settings, and the other 149 were right. Of 45 places where an English paragraph was divided, one was cut too late. Nobody has read the whole of it. Most of the rows marked `check` that were read were right too.
 
 **Chapters 39 and 40.** The two editions divide these in different places, so much of the French chapter 39 is matched with the English chapter 40.
 
